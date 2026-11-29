@@ -106,7 +106,7 @@ reflector --latest 10 --protocol https --sort rate
 
 Reflector выберет десять свежих зеркал с HTTPS и запишет их в mirrorlist, отсортировав по скорости. После смены зеркала снова выполни `pacman -Syyu`. Настройка зеркал разобрана подробнее в статье «[Настройка mirrorlist в Arch Linux](/arch-linux-mirrorlist-nastroyka)».
 
-## Что делать, если pacman пишет «failed to retrieve some files»
+## Что делать, если pacman пишет `failed to retrieve some files`
 
 Эта ошибка появляется раньше проверки подписей, на этапе скачивания. Pacman не смог получить файлы с зеркала вообще. Причины: зеркало лежит, сеть отвалилась, DNS не отвечает.
 

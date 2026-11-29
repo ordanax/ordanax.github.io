@@ -158,7 +158,7 @@ localectl set-locale LANG=en_US.UTF-8
 
 Однозначно AArch64. ARMv7-образ заточен под старые модели и использует vendor-ядро. На Pi 5 (BCM2712) mainline-ядро через AArch64-образ даёт полную поддержку железа.
 
-### Можно ли запустить Graphical Desktop на Pi с Arch Linux ARM?
+### Можно ли запустить графический рабочий стол на Pi с Arch Linux ARM?
 
 Да. Поставь Xorg или Wayland, GNOME/KDE/Sway, что угодно. Pi 4 с 4 ГБ RAM тянет GNOME нормально. Для серверных задач десктоп не нужен.
 
