@@ -342,7 +342,7 @@ noindex: true
 240. ✅ **С | bluetooth.service запущен, но NotReady** — rfkill, прошивки.
 241. ✅ **С | Bluetooth + Wi-Fi конфликт (RTL8852CE, MT7921e)** — антенны, прошивки, параметры.
 242. ✅ **Н | Автоподключение наушников после перезагрузки** — bluez autoconnect, trust.
-243. **Н | Геймпад/мышь по Bluetooth: особенности** — xpadneo, hid.
+243. ✅ **Н | Геймпад/мышь по Bluetooth: особенности** — xpadneo, hid.
 244. **Н | Bluetooth Audio на низкой громкости: Fix** — нормализация.
 245. **Н | Передача файлов по Bluetooth (obex)** — bluetoothctl, tools.
 
