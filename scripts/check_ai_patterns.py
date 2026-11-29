@@ -60,8 +60,8 @@ BAD_ENGLISH = {
     "statements", "millions", "finally", "actually", "basically",
 }
 
-WORD_RE = re.compile(r"[A-Za-z]+")
-GLUE_RE = re.compile(r"[А-Яа-яЁё][A-Za-z]|[A-Za-z][А-Яа-яЁё]")
+WORD_RE = re.compile(r"[A-Za-zÀ-ÿ]+")  # латиница, включая буквы с диакритикой
+GLUE_RE = re.compile(r"[А-Яа-яЁё][A-Za-zÀ-ÿ]|[A-Za-zÀ-ÿ][А-Яа-яЁё]")
 
 
 def prose_only(text):
