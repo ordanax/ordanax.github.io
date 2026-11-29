@@ -176,4 +176,3 @@ systemd-analyze critical-chain</code></pre>
 
 <p>Чтение логов начинается с трёх команд: <code>journalctl -b</code> для текущей загрузки, <code>journalctl -b -1</code> для предыдущей и <code>dmesg</code> для ядра. Добавьте фильтр по уровню, службе или времени и сохраните вывод в файл, если нужно разобрать его позже. Так поиск причины занимает минуты, а не часы.</p>
 
-<p><small>Эта статья входит в серию по содержанию контент-плана блога «Все об Arch Linux». Ссылка на партию: <a href="https://ordanax.github.io/bash-prodvinutye-praktiki">Статья про практики Bash</a></small></p>

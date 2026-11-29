@@ -108,4 +108,3 @@ echo $XDG_SESSION_TYPE</code></pre>
 
 <p>Ошибка Qt platform plugin почти всегда означает отсутствующий плагин или неверную переменную окружения. Начните с установки <code>qt5-wayland</code> и <code>qt6-wayland</code>, затем проверьте <code>QT_QPA_PLATFORM</code> и запустите приложение с <code>QT_DEBUG_PLUGINS=1</code>. Для приложений из Flatpak решение обычно сводится к обновлению самой сборки.</p>
 
-<p><small>Эта статья входит в серию по содержанию контент-плана блога «Все об Arch Linux». Ссылка на партию: <a href="https://ordanax.github.io/hyprland-chernyj-ekran">Статья о чёрном экране Hyprland</a></small></p>

@@ -134,4 +134,3 @@ systemctl --user list-units --type=service --state=running | head -20</code></pr
 
 <p>Автозапуск в Hyprland строится на <code>exec-once</code>, а переменные задаются строками <code>env</code>. Для диалогов и фоновых служб добавьте портал и пользовательские юниты systemd. Проверяйте результат через <code>pgrep</code> и <code>hyprctl getenv</code>, чтобы не гадать, что именно не стартовало.</p>
 
-<p><small>Эта статья входит в серию по содержанию контент-плана блога «Все об Arch Linux». Ссылка на партию: <a href="https://ordanax.github.io/hyprland-skrinshoty">Статья о скриншотах в Hyprland</a></small></p>

@@ -174,4 +174,3 @@ exec-once = hypridle</code></pre>
 
 <p>Обои в Linux выбирают под оболочку: у KDE и GNOME есть встроенные настройки, в Hyprland нужен <code>hyprpaper</code>, а в X11 помогает <code>nitrogen</code>. Храните изображения в одном каталоге, добавляйте восстановление фона в автозапуск и настраивайте блокировку отдельно от смены картинки.</p>
 
-<p><small>Эта статья входит в серию по содержанию контент-плана блога «Все об Arch Linux». Ссылка на партию: <a href="https://ordanax.github.io/xfce-whisker-menu">Статья про меню Whisker в XFCE</a></small></p>

@@ -150,4 +150,3 @@ sudo tar -xzf /etc-backup-*.tar.gz -C /</code></pre>
  <li>Восстановление из tar-архива, если сделали его заранее</li>
 </ol>
 
-<p><small>Эта статья входит в серию по содержанию контент-плана блога «Все об Arch Linux». Ссылка на партию: <a href="https://ordanax.github.io/system-recovery-offline">Статья про офлайн-восстановление</a></small></p>

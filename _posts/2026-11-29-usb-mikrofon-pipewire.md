@@ -101,4 +101,3 @@ mpv тест.wav</code></pre>
 
 <p>Начните с <code>wpctl status</code> и <code>pactl list short sources</code>, затем проверьте профиль, уровень и блокировку микрофона. Тест записи через <code>arecord</code> быстро покажет, проблема в устройстве или в конкретном приложении.</p>
 
-<p><small>Эта статья входит в серию по содержанию контент-плана блога «Все об Arch Linux». Ссылка на партию: <a href="https://ordanax.github.io/zvuk-v-igrah-minecraft">Статья о звуке в играх</a></small></p>

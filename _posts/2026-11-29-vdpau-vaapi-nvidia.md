@@ -100,4 +100,3 @@ mpv --hwdec=vdpau --vo=vdpau видео.mkv</code></pre>
 
 <p>Для большинства задач на NVIDIA подходит NVDEC в mpv или VAAPI в браузере. VDPAU стоит оставить как запасной путь для старых приложений. Проверяйте поддержку через <code>vdpauinfo</code> и <code>vainfo</code>, а включение ускорения через журнал проигрывателя, а не на глаз.</p>
 
-<p><small>Эта статья входит в серию по содержанию контент-плана блога «Все об Arch Linux». Ссылка на партию: <a href="https://ordanax.github.io/nvidia-bumblebee-ustarevshaya-schema">Статья про bumblebee</a></small></p>

@@ -92,4 +92,3 @@ pactl list sources | grep -E 'Name:|Volume:|Mute:'</code></pre>
 
 <p>Уровень микрофона настраивается в два этапа: аппаратное усиление в alsamixer и программная громкость в PipeWire. Проверяйте результат через <code>volumedetect</code>, держа пик между минус 12 и минус 6 децибел. Так голос будет громким, но без искажений.</p>
 
-<p><small>Эта статья входит в серию по содержанию контент-плана блога «Все об Arch Linux». Ссылка на партию: <a href="https://ordanax.github.io/shumopodavlenie-mikrofona">Статья про шумоподавление</a></small></p>

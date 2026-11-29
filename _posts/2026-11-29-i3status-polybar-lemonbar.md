@@ -166,4 +166,3 @@ exec --no-startup-id polybar --reload second &amp;</code></pre>
 
 <p>Для большинства пользователей i3 достаточно <code>i3status</code>: он прост и почти не ломается. Когда нужны стили и клики, ставьте <code>polybar</code>. Сценарий на <code>lemonbar</code> подходит для нестандартных задач, где важна полная свобода формата, а не готовые модули.</p>
 
-<p><small>Эта статья входит в серию по содержанию контент-плана блога «Все об Arch Linux». Ссылка на партию: <a href="https://ordanax.github.io/i3-konfig-dlya-raboty">Статья про конфиг i3</a></small></p>

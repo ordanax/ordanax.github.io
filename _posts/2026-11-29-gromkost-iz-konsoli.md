@@ -102,4 +102,3 @@ notify-send "Громкость" "$LEVEL %"</code></pre>
 
 <p>Консольные утилиты дают предсказуемое управление звуком в любой оболочке. Возьмите <code>pamixer</code> или <code>wpctl</code> для громкости, <code>playerctl</code> для воспроизведения и привяжите команды к мультимедийным клавишам. Проверка через <code>pamixer --get-volume</code> покажет результат без догадок.</p>
 
-<p><small>Эта статья входит в серию по содержанию контент-плана блога «Все об Arch Linux». Ссылка на партию: <a href="https://ordanax.github.io/bluetooth-kodeki-aac-aptx">Статья про Bluetooth-кодеки</a></small></p>

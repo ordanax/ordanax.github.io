@@ -90,4 +90,3 @@ echo $XDG_SESSION_TYPE</code></pre>
 
 <p>G-Sync и FreeSync на Arch Linux настраиваются за несколько шагов: совместимый монитор, DisplayPort, актуальный драйвер и поддержка в оболочке. Проверяйте результат через <code>nvidia-settings</code> и на практике, а не только по наличию галочки в меню.</p>
 
-<p><small>Эта статья входит в серию по содержанию контент-плана блога «Все об Arch Linux». Ссылка на партию: <a href="https://ordanax.github.io/vdpau-vaapi-nvidia">Статья про аппаратное видео</a></small></p>

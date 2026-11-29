@@ -171,4 +171,3 @@ sudo btrfs subvolume delete /.snapshots/старый-снапшот</code></pre>
  <li>Для минимализма, собственный pacman hook с Btrfs-снапшотом</li>
 </ul>
 
-<p><small>Эта статья входит в серию по содержанию контент-плана блога «Все об Arch Linux». Ссылка на партию: <a href="https://ordanax.github.io/pacman-paket-rollback">Статья про откат пакетов</a></small></p>

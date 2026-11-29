@@ -132,4 +132,3 @@ killall -HUP gnome-shell</code></pre>
 
 <p>Расширения делают GNOME гибче, но каждое из них привязано к версии оболочки. Установите <code>gnome-tweaks</code> и <code>chrome-gnome-shell</code>, проверяйте <code>gnome-shell --version</code> и не ставьте слишком много дополнений сразу. После обновления сначала проверьте список включённых, а уже потом возвращайте их на рабочий стол.</p>
 
-<p><small>Эта статья входит в серию по содержанию контент-плана блога «Все об Arch Linux». Ссылка на партию: <a href="https://ordanax.github.io/kde-plasma-posle-obnovleniya">Статья о восстановлении KDE Plasma</a></small></p>

@@ -111,4 +111,3 @@ sudo dmesg | grep -i -E 'touch|input|hid'</code></pre>
 
 <p>Сенсорный экран в Wayland работает через libinput, а управляется из конфига композитора. Начните с проверки <code>sudo libinput list-devices</code>, затем настройте режим указателя и привязки жестов. Старые инструменты X11 оставьте для отдельного сеанса, если без них никак не обойтись.</p>
 
-<p><small>Эта статья входит в серию по содержанию контент-плана блога «Все об Arch Linux». Ссылка на партию: <a href="https://ordanax.github.io/waybar-moduli-hyprland">Статья про waybar в Hyprland</a></small></p>

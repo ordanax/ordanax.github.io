@@ -152,4 +152,3 @@ sudo pacman -S --cacheonly linux nvidia linux-firmware</code></pre>
  <li>Храните архив важных пакетов на отдельном диске</li>
 </ol>
 
-<p><small>Эта статья входит в серию по содержанию контент-плана блога «Все об Arch Linux». Ссылка на партию: <a href="https://ordanax.github.io/snapshot-pred-obnovleniem">Статья про снэпшоты перед обновлением</a></small></p>

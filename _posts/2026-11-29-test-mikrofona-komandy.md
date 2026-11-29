@@ -89,4 +89,3 @@ ffmpeg -f pulse -i default -t 5 -af volumedetect -f null - 2&gt;&amp;1 \
 
 <p>Начните с <code>arecord</code>, чтобы проверить микрофон напрямую, затем запишите образец через <code>pw-record</code> и измерьте уровень через <code>volumedetect</code>. Если оба файла содержат чистый голос, проблема находится в приложении или в настройках звонка, а не в микрофоне.</p>
 
-<p><small>Эта статья входит в серию по содержанию контент-плана блога «Все об Arch Linux». Ссылка на партию: <a href="https://ordanax.github.io/mikrofon-v-brauzere">Статья о микрофоне в браузере</a></small></p>

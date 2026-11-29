@@ -97,4 +97,3 @@ systemctl enable --now osspd</code></pre>
 
 <p>Для старых программ сначала попробуйте <code>padsp</code>, затем <code>aoss</code>, и только в крайнем случае настраивайте <code>~/.asoundrc</code> или ставьте особый демон. В большинстве случаев достаточно одной команды при запуске, без изменения системных настроек.</p>
 
-<p><small>Эта статья входит в серию по содержанию контент-плана блога «Все об Arch Linux». Ссылка на партию: <a href="https://ordanax.github.io/net-zvuka-wireplumber">Статья про WirePlumber</a></small></p>

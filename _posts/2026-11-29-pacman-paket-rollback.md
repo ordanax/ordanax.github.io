@@ -95,4 +95,3 @@ pacman -U /var/cache/pacman/pkg/nvidia-535.133.01-1-x86_64.pkg.tar.zst</code></p
 
 <hr>
 
-<p><small>Эта статья входит в серию по содержанию контент-плана блога «Все об Arch Linux». Ссылка на партию: <a href="https://ordanax.github.io/vosstanovlenie-grub-posle-obnovleniya-povtornoe-gnezdo">Статья про восстановление GRUB</a></small></p>

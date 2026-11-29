@@ -123,4 +123,3 @@ bind = $mainMod SHIFT, M, exec, hyprctl setlayout monocle</code></pre>
 
 <p>Hyprland позволяет подобрать раскладку под задачу: dwindle подходит для сети терминалов, master, для работы с одним главным окном, а monocle, для чтения. Измените <code>general.layout</code>, настройте <code>mfact</code> и добавьте привязки для переключения, чтобы подгонять окна без правки конфига.</p>
 
-<p><small>Эта статья входит в серию по содержанию контент-плана блога «Все об Arch Linux». Ссылка на партию: <a href="https://ordanax.github.io/tachskrin-wayland-libinput">Статья про тачскрин в Wayland</a></small></p>

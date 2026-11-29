@@ -205,4 +205,3 @@ cp ~/.config/openbox/rc.xml.bak ~/.config/openbox/rc.xml</code></pre>
 
 <p>Openbox даёт стабильный рабочий стол с минимальным расходом ресурсов. Начните с копии файлов из <code>/etc/xdg/openbox</code>, назначьте несколько клавиш, добавьте меню и панель <code>tint2</code>. Проверяйте конфиг перед перезагрузкой и храните резервные копии рядом.</p>
 
-<p><small>Эта статья входит в серию по содержанию контент-плана блога «Все об Arch Linux». Ссылка на партию: <a href="https://ordanax.github.io/i3status-polybar-lemonbar">Статья о строке состояния в i3</a></small></p>

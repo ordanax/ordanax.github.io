@@ -81,4 +81,3 @@ pactl info | grep -i -E 'Default Source|Default Sink'</code></pre>
 
 <p>Высокое качество и микрофон одной Bluetooth-гарнитуры несовместимы в классическом профиле. Либо A2DP и отдельный микрофон, либо голосовой режим mSBC с низким качеством. Проверяйте активный профиль через <code>pactl list cards</code>, чтобы понимать, что именно выбрала система.</p>
 
-<p><small>Эта статья входит в серию по содержанию контент-плана блога «Все об Arch Linux». Ссылка на партию: <a href="https://ordanax.github.io/bluetooth-naushniki-ne-podklyuchayutsya">Статья про Bluetooth-наушники</a></small></p>

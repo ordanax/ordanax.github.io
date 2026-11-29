@@ -106,4 +106,3 @@ bluetoothctl devices</code></pre>
 
 <p>Состояние NotReady почти всегда означает, что адаптер заблокирован, обесточен или не получил прошивку. Начните с <code>rfkill</code> и <code>bluetoothctl show</code>, затем проверьте журнал ядра. Если в нём есть ошибка прошивки, обновление <code>linux-firmware</code> решает проблему чаще всего.</p>
 
-<p><small>Эта статья входит в серию по содержанию контент-плана блога «Все об Arch Linux». Ссылка на партию: <a href="https://ordanax.github.io/bluetooth-kachestvo-i-mikrofon">Статья про качество Bluetooth</a></small></p>

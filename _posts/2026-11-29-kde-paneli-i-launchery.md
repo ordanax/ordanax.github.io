@@ -155,4 +155,3 @@ mv ~/.config/plasma-org.kde.plasma.desktop-appletsrc ~/.config/plasma-org.kde.pl
 
 <p>После остановки Latte Dock рабочий стол можно собрать из встроенных частей Plasma: панели, лаунчера и виджета с папками. Проверьте версию оболочки, сохраните старые настройки и добавьте нужные элементы по одному. Так панель останется рабочей после обновлений и не будет зависеть от заброшенного проекта.</p>
 
-<p><small>Эта статья входит в серию по содержанию контент-плана блога «Все об Arch Linux». Ссылка на партию: <a href="https://ordanax.github.io/gnome-wayland-nvidia-udalennyy-dostup">Статья про GNOME на Wayland</a></small></p>
