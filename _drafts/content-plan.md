@@ -275,7 +275,7 @@ noindex: true
 193. ✅ **Н | МультиGPU: nvidia + amdgpu одновременно** — драйверы, Xorg, Wayland.
 194. ✅ **Н | xrandr команды для NVIDIA-конфигураций** — resolution, rotate, scale.
 195. ✅ **Н | Особенности `nvidia-dkms` vs статического ядра** — что выбрать и почему.
-196. **Н | «Failed to initialize NVML»: разбор** — DKMS, пересборка.
+196. ✅ **Н | «Failed to initialize NVML»: разбор** — DKMS, пересборка.
 197. ✅ **Н | NVIDIA на ноутбуке: питание, энергосбережение** — nvidia-prime, modeset, ядро-парам.
 
 ---

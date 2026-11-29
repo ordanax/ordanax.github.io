@@ -71,6 +71,7 @@ FOREIGN_WORDS = {
     "auch", "sehr", "ist", "oder", "nicht", "pour", "avec", "dans", "est",
     "per", "con", "los", "las", "una", "son", "más",
     "obsolete", "disputing", "number", "padding", "inside", "verbose",
+    "commands", "needed",
 }
 
 
