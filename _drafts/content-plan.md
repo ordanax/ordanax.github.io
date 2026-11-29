@@ -351,7 +351,7 @@ noindex: true
 ## 14. Wayland, композиторы, Hyprland
 
 246. ✅ **В | Приложения размытые/кривые на Wayland (Hyprland), XWayland** — масштабирование, fractional.
-247. **В | Hyprland с нуля: первый конфиг с комфортом** — окна, привязки, бары (waybar).
+247. ✅ **В | Hyprland с нуля: первый конфиг с комфортом** — окна, привязки, бары (waybar).
 248. **В | Hyprland чёрный экран: профилактика и лечение** — драйвер, NVIDIA, переменные.
 249. **В | Could not find the Qt platform plugin «wayland»** — qt5/6-wayland.
 250. **С | Hyprland: скриншоты (grim, slurp, flameshot)** — буфер обмена (кейс из чата).
