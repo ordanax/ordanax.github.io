@@ -372,7 +372,7 @@ noindex: true
 ## 15. Рабочие окружения: KDE / GNOME / XFCE
 
 262. ✅ **В | Какой DE выбрать / как сменить окружение** — KDE vs GNOME vs XFCE vs Hyprland без переустановки.
-263. **В | KDE Plasma: после установки — базовые настройки 2026** — темы, панели, виджеты.
+263. ✅ **В | KDE Plasma: после установки — базовые настройки 2026** — темы, панели, виджеты.
 264. **В | GDM/SDDM не запускается / «Unit file gdm.service does not exist»** — display manager, автологин.
 265. **В | KDE Plasma крашится / ведёт себя странно после обновления** — сброс, kwallet.
 266. **С | GNOME: расширения и tweaks** — gnome-tweaks, extensions сайт.
