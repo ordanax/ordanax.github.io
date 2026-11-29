@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Проверка постов на AI-паттерны (002_AI_ПАТТЕРНЫ.txt + СТИЛЬ-гайды канала).
+"""Проверка постов на AI-паттерны (002_AI_ПАТТЕРНЫ.txt + 013_РОЛЬ-ДЕТЕКТОР-ИИ.md).
 
 Ловит маркеры машинного текста:
   - длинное тире «—» (запрещено полностью, ноль на статью);
   - избыток средних тире «–» (норма: только диапазоны, максимум 3 на статью);
-  - канцелярит, шаблонные конструкции, связки и клише нейросети.
+  - канцелярит, шаблонные конструкции, связки и клише нейросети;
+  - английские слова в русском тексте (кроме технических терминов);
+  - склейки латиницы и кириллицы внутри слова («ЕслиPacman», «доКnown»).
 
 Запускать перед каждым git push (аналогично check_dates.py).
 Использование:
@@ -44,10 +46,35 @@ AI_PATTERNS = [
     r"\bстоит отметить\b",
     r"в данной статье",
     r"в этой статье",
+    r"\bпредотвра\b",
 ]
 AI_RE = re.compile("|".join(AI_PATTERNS), re.IGNORECASE)
 
 EN_MAX = 3  # максимум средних тире на статью (диапазоны)
+
+# Слова, которые в русском тексте почти всегда нейрослоп и подлежат замене.
+# Технические термины (kernel, boot, driver, device, config и т.п.) НЕ сюда:
+# они законно встречаются в старых постах как названия пакетов и команд.
+BAD_ENGLISH = {
+    "impulse", "problem", "problems", "known", "working", "dangerous",
+    "statements", "millions", "finally", "actually", "basically",
+}
+
+WORD_RE = re.compile(r"[A-Za-z]+")
+GLUE_RE = re.compile(r"[А-Яа-яЁё][A-Za-z]|[A-Za-z][А-Яа-яЁё]")
+
+
+def prose_only(text):
+    """Убирает front matter, блоки кода, встроенный код и теги, оставляя прозу."""
+    text = re.sub(r"\A---\n.*?\n---\n", "", text, flags=re.S)
+    text = re.sub(r"```.*?```", " ", text, flags=re.S)          # markdown fenced code
+    text = re.sub(r"<pre>.*?</pre>", " ", text, flags=re.S | re.I)  # HTML code block
+    text = re.sub(r"`[^`]*`", " ", text)                          # inline `code`
+    text = re.sub(r"<code>.*?</code>", " ", text, flags=re.S | re.I)
+    text = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", text)           # markdown links -> text
+    text = re.sub(r"https?://\S+", " ", text)                      # raw URLs
+    text = re.sub(r"<[^>]+>", " ", text)
+    return text
 
 
 def check_file(path):
@@ -71,6 +98,20 @@ def check_file(path):
             key = m.group(0).lower()
             found[key] = found.get(key, 0) + 1
         problems.append("AI-слова: " + ", ".join(f"{k}×{v}" for k, v in sorted(found.items())))
+
+    prose = prose_only(text)
+
+    glue = sorted(set(GLUE_RE.findall(prose)))
+    if glue:
+        problems.append("склейки латиницы и кириллицы: " + ", ".join(glue[:10]))
+
+    bad = {}
+    for m in WORD_RE.finditer(prose):
+        w = m.group(0).lower()
+        if w in BAD_ENGLISH:
+            bad[w] = bad.get(w, 0) + 1
+    if bad:
+        problems.append("английские слова в русском тексте: " + ", ".join(f"{k}×{v}" for k, v in sorted(bad.items())))
 
     return problems
 

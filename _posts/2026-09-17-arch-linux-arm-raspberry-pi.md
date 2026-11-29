@@ -141,7 +141,7 @@ localectl set-locale LANG=en_US.UTF-8
 
 ## Какие пакеты и драйверы доступны на ARM
 
-Пакетный менеджер: обычный pacman с репозиториями `alarm` и `archlinuxarm`. Многие пакеты из основного Arch пересобраны под ARM. AUR доступен, но не все PKGBUILDы работают на ARM.
+Пакетный менеджер: обычный pacman с репозиториями `alarm` и `archlinuxarm`. Многие пакеты из основного Arch пересобраны под ARM. AUR доступен, но не все PKGBUILD-ы работают на ARM.
 
 Что из коробки работает на Raspberry Pi 4/5:
 
