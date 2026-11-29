@@ -375,7 +375,7 @@ noindex: true
 263. ✅ **В | KDE Plasma: после установки — базовые настройки 2026** — темы, панели, виджеты.
 264. ✅ **В | GDM/SDDM не запускается / «Unit file gdm.service does not exist»** — display manager, автологин.
 265. ✅ **В | KDE Plasma крашится / ведёт себя странно после обновления** — сброс, kwallet.
-266. **С | GNOME: расширения и tweaks** — gnome-tweaks, extensions сайт.
+266. ✅ **С | GNOME: расширения и tweaks** — gnome-tweaks, extensions сайт.
 267. **С | KDE: настроить внешний монитор и мультиэкран** — kscreen, расположение.
 268. **С | XFCE: «легко и просто» 2026** — панели, композитор.
 269. **С | KDE Plasma + Wayland: особенности** — X11-приложения, GPU.
