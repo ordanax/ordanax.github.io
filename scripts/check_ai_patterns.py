@@ -62,6 +62,14 @@ BAD_ENGLISH = {
 
 WORD_RE = re.compile(r"[A-Za-zÀ-ÿ]+")  # латиница, включая буквы с диакритикой
 GLUE_RE = re.compile(r"[А-Яа-яЁё][A-Za-zÀ-ÿ]|[A-Za-zÀ-ÿ][А-Яа-яЁё]")
+# Китайские иероглифы в русском тексте, критичный нейрослоп.
+CJK_RE = re.compile(r"[\u4e00-\u9fff\u3400-\u4dbf]")
+# Иноязычные слова, которые нейросеть вставляет в русскую фразу.
+FOREIGN_WORDS = {
+    "mediante", "poco", "largo", "padame", "usar", "tiene", "probleme",
+    "auch", "sehr", "ist", "oder", "nicht", "pour", "avec", "dans", "est",
+    "per", "con", "los", "las", "una", "son", "más",
+}
 
 
 def prose_only(text):
@@ -105,13 +113,16 @@ def check_file(path):
     if glue:
         problems.append("склейки латиницы и кириллицы: " + ", ".join(glue[:10]))
 
+    if CJK_RE.search(prose):
+        problems.append("китайские иероглифы в русском тексте: " + ", ".join(sorted(set(CJK_RE.findall(prose)))[:10]))
+
     bad = {}
     for m in WORD_RE.finditer(prose):
         w = m.group(0).lower()
-        if w in BAD_ENGLISH:
+        if w in BAD_ENGLISH or w in FOREIGN_WORDS:
             bad[w] = bad.get(w, 0) + 1
     if bad:
-        problems.append("английские слова в русском тексте: " + ", ".join(f"{k}×{v}" for k, v in sorted(bad.items())))
+        problems.append("иноязычные слова в русском тексте: " + ", ".join(f"{k}×{v}" for k, v in sorted(bad.items())))
 
     return problems
 
