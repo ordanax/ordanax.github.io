@@ -357,7 +357,7 @@ noindex: true
 250. ✅ **С | Hyprland: скриншоты (grim, slurp, flameshot)** — буфер обмена (кейс из чата).
 251. ✅ **С | Hyprland: автозапуск и окружение** — hyprctl, exec-once.
 252. ✅ **С | Wayland и указатели: масштаб, fractional scaling** — xwayland fix, GTK/Qt переменные.
-253. **С | Переход на Wayland: чек-лист совместимости приложений** — kdeconnect, teamviewer, экраны.
+253. ✅ **С | Переход на Wayland: чек-лист совместимости приложений** — kdeconnect, teamviewer, экраны.
 254. **С | Sway: настройка «i3 на Wayland»** — конфиг, работа.
 255. **С | Экранная запись на Wayland: obs, wf-recorder** — portal, pipewire.
 256. **Н | Wayfire/композиторы «на прокачку»** — обзор.
