@@ -2,7 +2,7 @@
 layout: post
 title: "Sway: i3 на Wayland, первый конфиг и работа"
 description: "Как настроить Sway на Arch Linux: мониторы, модификатор, рабочие столы, автозапуск и отличия от i3, если вы пришли с X11"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:10:20 +0300
 permalink: /sway-i3-na-wayland
 categories:
   - linux

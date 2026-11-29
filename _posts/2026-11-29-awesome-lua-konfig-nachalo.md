@@ -2,7 +2,7 @@
 layout: post
 title: "awesome: Lua-конфиг для экстремалов, начало"
 description: "Как начать работу с awesome WM на Arch Linux: установка, rc.lua, виджеты и раскладки, сочетания клавиш, проверка конфига и восстановление после ошибки"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:43:35 +0300
 permalink: /awesome-lua-konfig-nachalo
 categories:
   - linux

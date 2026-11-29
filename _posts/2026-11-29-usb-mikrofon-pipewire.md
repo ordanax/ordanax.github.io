@@ -2,7 +2,7 @@
 layout: post
 title: "USB-микрофон молчит в PipeWire: проверка источника и шум"
 description: "Как найти и настроить USB-микрофон на Arch Linux: wpctl status, профили входа, уровень усиления, тест записи и постоянный шум"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 20:53:02 +0300
 permalink: /usb-mikrofon-pipewire
 categories:
   - linux

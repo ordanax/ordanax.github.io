@@ -2,7 +2,7 @@
 layout: post
 title: "Размытые приложения в Wayland и Hyprland: масштабирование"
 description: "Почему приложения выглядят размытыми или слишком мелкими на Hyprland: дробный масштаб, XWayland, переменные GTK и Qt, настройка мониторов"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:04:12 +0300
 permalink: /razmytye-prilozheniya-wayland
 categories:
   - linux

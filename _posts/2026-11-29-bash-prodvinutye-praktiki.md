@@ -2,7 +2,7 @@
 layout: post
 title: "Bash: продвинутые практики 2026"
 description: "Как сделать Bash удобнее: история команд, алиасы и функции, безопасные сценарии, set -euo pipefail, проверка синтаксиса, подсказки и резервные копии конфигов"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:49:05 +0300
 permalink: /bash-prodvinutye-praktiki
 categories:
   - linux

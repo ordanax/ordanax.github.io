@@ -2,7 +2,7 @@
 layout: post
 title: "i3status, polybar или lemonbar: как выбрать строку состояния"
 description: "Сравнение трёх способов сделать панель в i3: простой i3status, стилизуемый polybar и минимальный lemonbar со своим сценарием, примеры конфигов и типичные ошибки"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:40:33 +0300
 permalink: /i3status-polybar-lemonbar
 categories:
   - linux

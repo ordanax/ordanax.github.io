@@ -2,7 +2,7 @@
 layout: post
 title: "События в Hyprland: hyprctl clients и окна в скриптах"
 description: "Как получать информацию об окнах в Hyprland: hyprctl clients в формате JSON, разбор через jq, подписка на события через сокет и статус в waybar"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:13:37 +0300
 permalink: /hyprland-sobytiya-okna
 categories:
   - linux

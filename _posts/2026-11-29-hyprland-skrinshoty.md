@@ -2,7 +2,7 @@
 layout: post
 title: "Скриншоты в Hyprland: grim, slurp и буфер обмена"
 description: "Как делать скриншоты в Hyprland и копировать их в буфер обмена: grim, slurp, swappy и wl-copy, привязки клавиш и работа с несколькими мониторами"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:07:29 +0300
 permalink: /hyprland-skrinshoty
 categories:
   - linux

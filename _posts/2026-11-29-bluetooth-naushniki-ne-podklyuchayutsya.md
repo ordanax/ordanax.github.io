@@ -2,7 +2,7 @@
 layout: post
 title: "Bluetooth-наушники не подключаются или тихо играют"
 description: "Что делать, если наушники отваливаются после обновления: A2DP, Endpoint unregistered, кодек, профиль и переподключение устройства"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 20:57:54 +0300
 permalink: /bluetooth-naushniki-ne-podklyuchayutsya
 categories:
   - linux

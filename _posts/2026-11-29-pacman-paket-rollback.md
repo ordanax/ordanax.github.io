@@ -2,7 +2,7 @@
 layout: post
 title: "Откат одного пакета в Arch: примеры и способы"
 description: "Как откатить пакет в Arch Linux: кэш pacman, NVIDIA, Mesa, WirePlumber и старое ядро"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 20:13:23 +0300
 permalink: /pacman-paket-rollback
 categories:
   - linux

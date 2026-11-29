@@ -2,7 +2,7 @@
 layout: post
 title: "Bluetooth-аудио тихо играет: нормализация громкости"
 description: "Почему звук через Bluetooth-наушники тише, чем через провод: абсолютная громкость, профили, ограничения и нормализация через EasyEffects"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:02:46 +0300
 permalink: /bluetooth-tihij-zvuk
 categories:
   - linux

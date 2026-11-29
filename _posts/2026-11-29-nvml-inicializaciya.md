@@ -2,7 +2,7 @@
 layout: post
 title: "Failed to initialize NVML: разбор ошибки nvidia-smi"
 description: "Почему nvidia-smi пишет Failed to initialize NVML: несовпадение версий драйвера и ядра, DKMS, конфликт nvidia и nvidia-open, перезагрузка после обновления"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 20:45:11 +0300
 permalink: /nvml-inicializaciya
 categories:
   - linux

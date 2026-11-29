@@ -2,7 +2,7 @@
 layout: post
 title: "Обои и скринсейвер в 2026: как разнообразить рабочий стол"
 description: "Как менять обои на Arch Linux: встроенные средства KDE, GNOME и Cinnamon, hyprpaper в Hyprland, nitrogen для X11, автосмена и блокировка экрана через hypridle"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:34:47 +0300
 permalink: /oboi-i-skreensaver
 categories:
   - linux

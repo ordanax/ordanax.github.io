@@ -2,7 +2,7 @@
 layout: post
 title: "Hyprland с нуля: первый конфиг с комфортом"
 description: "Как написать первый рабочий конфиг Hyprland: мониторы, клавиши, группы окон, автозапуск и подключение waybar без лишних догадок"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:04:57 +0300
 permalink: /hyprland-pervyj-konfig
 categories:
   - linux

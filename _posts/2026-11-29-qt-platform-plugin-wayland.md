@@ -2,7 +2,7 @@
 layout: post
 title: "Could not find the Qt platform plugin wayland: разбор ошибки"
 description: "Как исправить ошибку запуска Qt-приложений на Wayland: пакеты qt5-wayland и qt6-wayland, переменная QT_QPA_PLATFORM и несовместимость версий"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:06:43 +0300
 permalink: /qt-platform-plugin-wayland
 categories:
   - linux

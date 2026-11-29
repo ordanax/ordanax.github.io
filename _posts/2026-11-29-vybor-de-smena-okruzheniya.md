@@ -2,7 +2,7 @@
 layout: post
 title: "Как сменить окружение на Arch Linux без переустановки"
 description: "KDE, GNOME, XFCE или Hyprland: как поставить несколько оболочек, переключать сеансы в менеджере входа и не получить конфликт конфигов"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:18:04 +0300
 permalink: /vybor-de-smena-okruzheniya
 categories:
   - linux

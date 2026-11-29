@@ -2,7 +2,7 @@
 layout: post
 title: "Переход на Wayland: чек-лист совместимости приложений"
 description: "Как проверить программы перед переходом с X11 на Wayland: XWayland, скриншоты, удалённый доступ, KDE Connect и TeamViewer, запись экрана"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:09:45 +0300
 permalink: /perehod-na-wayland-cheklist
 categories:
   - linux

@@ -2,7 +2,7 @@
 layout: post
 title: "KDE Plasma на Wayland: X11-приложения и графический процессор"
 description: "Особенности сеанса Plasma Wayland: проверка типа сеанса, XWayland для старых программ, переменные для NVIDIA, порталы для записи экрана и типичные проблемы"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:25:05 +0300
 permalink: /kde-plasma-wayland-osobennosti
 categories:
   - linux

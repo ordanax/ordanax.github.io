@@ -2,7 +2,7 @@
 layout: post
 title: "Hyprland: чёрный экран при запуске, профилактика и лечение"
 description: "Почему Hyprland не стартует с NVIDIA: переменные GBM_BACKEND и __GLX_VENDOR_LIBRARY_NAME, драйвер, drm и проверка через Hyprland из консоли"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:05:48 +0300
 permalink: /hyprland-chernyj-ekran
 categories:
   - linux

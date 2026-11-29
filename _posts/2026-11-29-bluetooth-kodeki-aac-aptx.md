@@ -2,7 +2,7 @@
 layout: post
 title: "Bluetooth и кодеки AAC, aptX в PipeWire"
 description: "Как узнать и выбрать кодек Bluetooth-наушников на Arch Linux: SBC, AAC, aptX, LDAC, профили A2DP и mSBC для звонков"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 20:48:27 +0300
 permalink: /bluetooth-kodeki-aac-aptx
 categories:
   - linux

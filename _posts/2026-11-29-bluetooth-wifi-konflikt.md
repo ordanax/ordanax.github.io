@@ -2,7 +2,7 @@
 layout: post
 title: "Bluetooth и Wi-Fi конфликтуют: RTL8852CE, MT7921e"
 description: "Что делать, если Bluetooth-аудио прерывается при работе Wi-Fi: общий диапазон 2,4 ГГц, прошивки, параметры сосуществования и переход на 5 ГГц"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:00:47 +0300
 permalink: /bluetooth-wifi-konflikt
 categories:
   - linux

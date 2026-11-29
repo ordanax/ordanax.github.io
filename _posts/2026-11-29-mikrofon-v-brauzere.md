@@ -2,7 +2,7 @@
 layout: post
 title: "Микрофон в браузере не работает: разрешения и PipeWire"
 description: "Почему микрофон не слышно в Google Meet и других звонках: выбор источника, разрешения сайта, Flatpak и проверка через about:webrtc"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 20:56:04 +0300
 permalink: /mikrofon-v-brauzere
 categories:
   - linux

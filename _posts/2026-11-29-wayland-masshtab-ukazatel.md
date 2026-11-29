@@ -2,7 +2,7 @@
 layout: post
 title: "Wayland: масштаб экрана и поведение указателя"
 description: "Как настроить дробный масштаб в Wayland и Hyprland: размер курсора, скорость указателя, XWayland и переменные GTK и Qt"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:08:58 +0300
 permalink: /wayland-masshtab-ukazatel
 categories:
   - linux

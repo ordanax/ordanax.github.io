@@ -2,7 +2,7 @@
 layout: post
 title: "Настройка KDE: экспорт настроек композитора KWin"
 description: "Как сохранить и перенести настройки KWin в kwinrc: поиск нужных ключей, kwriteconfig6 для Plasma 6, резервные копии, перезапуск композитора и откат изменений"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:36:54 +0300
 permalink: /kwinrc-eksport-nastroek
 categories:
   - linux

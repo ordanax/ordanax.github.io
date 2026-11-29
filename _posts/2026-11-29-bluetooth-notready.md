@@ -2,7 +2,7 @@
 layout: post
 title: "bluetooth.service запущен, но адаптер NotReady"
 description: "Что делать, если bluetoothctl показывает NotReady: rfkill, отсутствующие прошивки, AutoEnable и инициализация адаптера в Arch Linux"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 20:59:12 +0300
 permalink: /bluetooth-notready
 categories:
   - linux

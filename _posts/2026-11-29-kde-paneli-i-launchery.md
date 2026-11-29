@@ -2,7 +2,7 @@
 layout: post
 title: "Панели и лаунчеры в KDE: чем заменить Latte Dock"
 description: "Как обойтись без Latte Dock в KDE Plasma 6: встроенная панель, лаунчер Kickoff, виджет Folders, горячие клавиши и перенос старых настроек"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:32:10 +0300
 permalink: /kde-paneli-i-launchery
 categories:
   - linux

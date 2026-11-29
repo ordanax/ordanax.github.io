@@ -2,7 +2,7 @@
 layout: post
 title: "Передача файлов по Bluetooth на Arch Linux: OBEX"
 description: "Как отправлять и принимать файлы по Bluetooth через bluetoothctl, obexctl и gnome-user-share: сопряжение, каталог приёма и типичные ошибки"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:03:30 +0300
 permalink: /bluetooth-peredacha-fajlov
 categories:
   - linux

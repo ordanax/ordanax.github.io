@@ -2,7 +2,7 @@
 layout: post
 title: "Тест микрофона: команды и утилиты на Arch Linux"
 description: "Как проверить микрофон на Arch Linux: arecord, pw-record, ffmpeg volumedetect, Sound Recorder и проверка уровня записи"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 20:56:35 +0300
 permalink: /test-mikrofona-komandy
 categories:
   - linux

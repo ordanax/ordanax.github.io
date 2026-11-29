@@ -2,7 +2,7 @@
 layout: post
 title: "Cinnamon на Arch Linux: дружелюбный переход"
 description: "Как поставить Cinnamon на Arch Linux: пакеты и менеджер входа, панель и мини-приложения, настройки тем и горячего угла, отличия от KDE и GNOME"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:33:02 +0300
 permalink: /cinnamon-na-arch
 categories:
   - linux

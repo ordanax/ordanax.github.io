@@ -2,7 +2,7 @@
 layout: post
 title: "bspwm: двоичный тайлинг и команды bspc"
 description: "Как настроить bspwm на Arch Linux: дерево окон, команды bspc, сочетания клавиш, правила для приложений, sxhkd и строка состояния"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:42:38 +0300
 permalink: /bspwm-dvoichnyy-tayling
 categories:
   - linux

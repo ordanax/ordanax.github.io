@@ -2,7 +2,7 @@
 layout: post
 title: "Старые программы и звук: эмуляция OSS и ALSA"
 description: "Как заставить старую программу работать со звуком на Arch Linux: aoss, padsp, конфигурация ALSA и устройство /dev/dsp"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 20:51:26 +0300
 permalink: /oss-alsa-emulyaciya
 categories:
   - linux

@@ -2,7 +2,7 @@
 layout: post
 title: "Звук уходит на разные выходы: как собрать всё в один"
 description: "Как разобраться, когда приложения играют через разные устройства: pactl move-sink-input, объединённый выход в PipeWire и маршрутизация через pavucontrol"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 20:50:11 +0300
 permalink: /zvuk-raznye-vyvody
 categories:
   - linux

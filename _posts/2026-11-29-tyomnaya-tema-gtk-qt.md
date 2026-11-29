@@ -2,7 +2,7 @@
 layout: post
 title: "Тёмная тема в GTK и Qt везде: единый стиль приложений"
 description: "Как включить тёмную тему во всех приложениях на Arch Linux: настройки GTK 3 и GTK 4, стили Qt, Kvantum, темы приложений и типичные проблемы с отдельными программами"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:30:17 +0300
 permalink: /tyomnaya-tema-gtk-qt
 categories:
   - linux

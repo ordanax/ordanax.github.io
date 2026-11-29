@@ -2,7 +2,7 @@
 layout: post
 title: "Нет вывода видео после обновления: пошаговый разбор"
 description: "Что делать, если после pacman -Syu пропала картинка: проверка загрузчика, старое ядро в GRUB, nomodeset на один запуск, журналы и откат драйвера"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 20:41:03 +0300
 permalink: /net-vyvoda-video-posle-obnovleniya
 categories:
   - linux

@@ -2,7 +2,7 @@
 layout: post
 title: "Геймпад и мышь по Bluetooth: особенности подключения"
 description: "Как подключить Bluetooth-геймпад и мышь к Arch Linux: xpadneo для Xbox, HID-профили, задержка ввода, сопряжение и профили HID"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:02:06 +0300
 permalink: /bluetooth-gejmpad-mysh
 categories:
   - linux

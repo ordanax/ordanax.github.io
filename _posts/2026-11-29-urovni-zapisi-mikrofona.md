@@ -2,7 +2,7 @@
 layout: post
 title: "Уровни записи микрофона: как выставить усиление"
 description: "Как настроить громкость микрофона на Arch Linux: alsamixer и pactl, пики звука, аппаратное и программное усиление, проверка через volumedetect"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 20:55:26 +0300
 permalink: /urovni-zapisi-mikrofona
 categories:
   - linux

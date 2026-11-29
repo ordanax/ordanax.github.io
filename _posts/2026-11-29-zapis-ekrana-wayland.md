@@ -2,7 +2,7 @@
 layout: post
 title: "Запись экрана на Wayland: wf-recorder и OBS"
 description: "Как записать экран в Hyprland и Sway: wf-recorder, OBS через портал Pipewire, выбор области, звук и типичные ошибки"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:10:52 +0300
 permalink: /zapis-ekrana-wayland
 categories:
   - linux

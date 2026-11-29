@@ -2,7 +2,7 @@
 layout: post
 title: "KDE: внешний монитор и мультиэкран без догадок"
 description: "Как настроить второй монитор в KDE Plasma: kscreen-doctor, расположение выходов, частоты и масштаб, клонирование и типичные ошибки определения"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:23:13 +0300
 permalink: /kde-vneshnij-monitor
 categories:
   - linux

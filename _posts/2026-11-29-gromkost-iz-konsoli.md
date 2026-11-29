@@ -2,7 +2,7 @@
 layout: post
 title: "Громкость и плеер из консоли: pamixer, playerctl, горячие клавиши"
 description: "Как менять громкость и управлять воспроизведением из терминала и привязать команды к клавишам в Wayland: pactl, pamixer, wpctl, playerctl"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 20:49:05 +0300
 permalink: /gromkost-iz-konsoli
 categories:
   - linux

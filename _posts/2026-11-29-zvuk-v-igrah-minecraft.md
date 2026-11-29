@@ -2,7 +2,7 @@
 layout: post
 title: "Звук в играх не работает: разбор на примере Minecraft"
 description: "Почему в игре нет звука, хотя система играет: OpenAL, ALSA и PulseAudio, выбор профиля устройства, 32-битные библиотеки и нужные переменные окружения"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 20:52:21 +0300
 permalink: /zvuk-v-igrah-minecraft
 categories:
   - linux

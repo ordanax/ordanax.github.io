@@ -2,7 +2,7 @@
 layout: post
 title: "Автозапуск приложений в оконных менеджерах"
 description: "Как настроить автозапуск в i3, Openbox, bspwm и awesome: ~/.xinitrc, autostart, exec и exec_always, systemd user, отладка дублей и порядок запуска"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:45:38 +0300
 permalink: /avtozapusk-v-okonnykh-menedzherakh
 categories:
   - linux

@@ -2,7 +2,7 @@
 layout: post
 title: "Wayfire и другие композиторы: что выбрать вместо Hyprland"
 description: "Обзор Wayfire, Sway, River и Labwc на Arch Linux: чем отличаются подходы к управлению окнами, когда стоит перейти и что нужно для запуска"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:12:35 +0300
 permalink: /wayfire-kompozitory-obzor
 categories:
   - linux

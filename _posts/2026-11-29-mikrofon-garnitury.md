@@ -2,7 +2,7 @@
 layout: post
 title: "Микрофон гарнитуры не работает, а встроенный работает"
 description: "Как выбрать микрофон гарнитуры на Arch Linux: профили входа, jack detection, комбинированный разъём 3,5 мм и настройка HDA"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 20:53:54 +0300
 permalink: /mikrofon-garnitury
 categories:
   - linux

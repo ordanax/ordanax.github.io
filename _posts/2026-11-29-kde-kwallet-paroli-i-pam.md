@@ -2,7 +2,7 @@
 layout: post
 title: "KDE kwallet: пароли и авторизация через PAM"
 description: "Как работает связка ключей KDE: открытие при входе, модуль PAM, смена пароля учётной записи, бесконечные запросы и восстановление доступа к паролям"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:26:12 +0300
 permalink: /kde-kwallet-paroli-i-pam
 categories:
   - linux

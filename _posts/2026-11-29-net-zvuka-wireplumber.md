@@ -2,7 +2,7 @@
 layout: post
 title: "Нет звука, если выключен WirePlumber: проверка служб и D-Bus"
 description: "Что делать, когда PipeWire работает, но звука нет: состояние пользовательских служб WirePlumber, журнал, конфликт с pipewire-media-session и сессия D-Bus"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 20:50:48 +0300
 permalink: /net-zvuka-wireplumber
 categories:
   - linux

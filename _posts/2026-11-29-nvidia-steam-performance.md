@@ -2,7 +2,7 @@
 layout: post
 title: "NVIDIA и Steam: режим производительности ломает запуск игр"
 description: "Что делать, если Steam не запускает игру на гибридной графике NVIDIA: режим производительности, prime-run и переменная DRI_PRIME"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 20:38:11 +0300
 permalink: /nvidia-steam-performance
 categories:
   - linux

@@ -2,7 +2,7 @@
 layout: post
 title: "picom: композит для лёгких оконных менеджеров"
 description: "Как настроить picom в i3, Openbox и bspwm: установка, конфиг picom.conf, тени, размытие, vsync, производительность и типичные ошибки"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:46:48 +0300
 permalink: /pikom-kompozit-dlya-legkikh-wm
 categories:
   - linux

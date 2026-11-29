@@ -2,7 +2,7 @@
 layout: post
 title: "Первая загрузка после сбоя: алгоритм действий"
 description: "Что делать при первой загрузке после сбоя: fsck, journalctl, диагностика дисков и восстановление загрузчика"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 20:16:29 +0300
 permalink: /first-boot-after-fail
 categories:
   - linux

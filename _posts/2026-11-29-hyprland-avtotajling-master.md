@@ -2,7 +2,7 @@
 layout: post
 title: "Hyprland: автоматический тайлинг и мастер-слои"
 description: "Как работает раскладка окон в Hyprland: dwindle, master и monocle, параметры master, принудительное разделение и переключение раскладки на лету"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:16:18 +0300
 permalink: /hyprland-avtotajling-master
 categories:
   - linux

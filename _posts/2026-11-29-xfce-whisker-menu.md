@@ -2,7 +2,7 @@
 layout: post
 title: "Меню приложений в XFCE: Whisker Menu и настройка"
 description: "Как поставить и настроить Whisker Menu в XFCE: добавление в панель, избранное и категории, поиск, горячие клавиши, восстановление меню и причины, почему плагин не появляется"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:33:56 +0300
 permalink: /xfce-whisker-menu
 categories:
   - linux

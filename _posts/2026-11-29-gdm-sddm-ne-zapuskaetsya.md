@@ -2,7 +2,7 @@
 layout: post
 title: "GDM или SDDM не запускается: ошибка юнита и автологин"
 description: "Что делать, если после загрузки нет меню входа: Unit file gdm.service does not exist, проверка graphical.target, журналы менеджера и настройка автологина"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:20:18 +0300
 permalink: /gdm-sddm-ne-zapuskaetsya
 categories:
   - linux

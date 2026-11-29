@@ -2,7 +2,7 @@
 layout: post
 title: "NVIDIA и bumblebee: устаревшая, но всё ещё живая схема"
 description: "Когда на старом ноутбуке помогает bumblebee с bbswitch и primus, как настроить optirun и почему современный PRIME вытеснил эту схему"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 20:42:14 +0300
 permalink: /nvidia-bumblebee-ustarevshaya-schema
 categories:
   - linux

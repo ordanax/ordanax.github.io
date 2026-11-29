@@ -2,7 +2,7 @@
 layout: post
 title: "Частичное обновление: почему нельзя и как поймать при -Syu"
 description: "Почему частичное обновление pacman опасно для Arch Linux, какие риски оно несет и как избежать поломки системы"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 20:16:57 +0300
 permalink: /partial-upgrade
 categories:
   - linux

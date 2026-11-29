@@ -2,7 +2,7 @@
 layout: post
 title: "Задержка звука: настройка буферов в PipeWire"
 description: "Как снизить задержку звука на Arch Linux: размер буфера PipeWire, частота дискретизации, проверка через pw-top и компромисс между задержкой и тресками"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 20:47:11 +0300
 permalink: /zaderzhka-zvuka-buffy
 categories:
   - linux

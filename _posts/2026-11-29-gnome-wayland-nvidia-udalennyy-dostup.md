@@ -2,7 +2,7 @@
 layout: post
 title: "GNOME на Wayland: NVIDIA и удалённый доступ"
 description: "Как работает GNOME на Wayland с драйвером NVIDIA: проверка сеанса, переменные окружения, чёрный экран, порталы и настройка удалённого доступа через RDP"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:31:10 +0300
 permalink: /gnome-wayland-nvidia-udalennyy-dostup
 categories:
   - linux

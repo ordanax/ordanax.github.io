@@ -2,7 +2,7 @@
 layout: post
 title: "Автологин и пользователи в Arch Linux: настройка и безопасность"
 description: "Как создать пользователя, включить автологин в SDDM и GDM, настроить sudo и понять риски автоматического входа на общем компьютере"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:27:52 +0300
 permalink: /avtologin-i-polzovateli
 categories:
   - linux

@@ -2,7 +2,7 @@
 layout: post
 title: "Снэпшот перед обновлением: привычка, которая спасает"
 description: "Как делать снапшоты системы перед обновлением Arch Linux: Timeshift, Snapper, Btrfs и pacman hook"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 20:14:54 +0300
 permalink: /snapshot-pred-obnovleniem
 categories:
   - linux

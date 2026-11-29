@@ -2,7 +2,7 @@
 layout: post
 title: "Waybar в Hyprland: модули и кастомизация панели"
 description: "Как настроить waybar в Hyprland: структура конфига, встроенные и собственные модули, стили CSS, несколько мониторов и типичные ошибки"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:14:33 +0300
 permalink: /waybar-moduli-hyprland
 categories:
   - linux

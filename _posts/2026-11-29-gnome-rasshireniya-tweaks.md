@@ -2,7 +2,7 @@
 layout: post
 title: "GNOME: расширения и gnome-tweaks после установки"
 description: "Как управлять расширениями GNOME: gnome-tweaks, сайт расширений, команда gnome-extensions, совместимость версий и восстановление после обновления оболочки"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:22:18 +0300
 permalink: /gnome-rasshireniya-tweaks
 categories:
   - linux

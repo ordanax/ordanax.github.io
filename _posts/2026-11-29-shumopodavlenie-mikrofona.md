@@ -2,7 +2,7 @@
 layout: post
 title: "Шумоподавление микрофона в EasyEffects: фильтры и RNNoise"
 description: "Как убрать шум из микрофона на Arch Linux: EasyEffects, плагин шумоподавления RNNoise, виртуальный источник и проверка качества записи"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 20:54:36 +0300
 permalink: /shumopodavlenie-mikrofona
 categories:
   - linux

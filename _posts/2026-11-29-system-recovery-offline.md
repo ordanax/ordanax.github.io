@@ -2,7 +2,7 @@
 layout: post
 title: "Восстановление Arch Linux без интернета: pacman -U и офлайн-кэш"
 description: "Как восстанавливать Arch Linux без интернета: кэш pacman, откат пакетов, DKMS и локальные репозитории"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 20:15:28 +0300
 permalink: /system-recovery-offline
 categories:
   - linux

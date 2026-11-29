@@ -2,7 +2,7 @@
 layout: post
 title: "Openbox: лёгкий и настраиваемый оконный менеджер"
 description: "Как настроить Openbox на Arch Linux: файлы rc.xml и menu.xml, сочетания клавиш, меню приложений, темы оформления, автозапуск и работа с tint2"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:41:38 +0300
 permalink: /openbox-legkiy-i-nastraivaemyy
 categories:
   - linux

@@ -2,7 +2,7 @@
 layout: post
 title: "KDE Plasma после установки: базовые настройки"
 description: "Что настроить в KDE Plasma сразу после установки на Arch Linux: тема и шрифты, панель и виджеты, клавиатура, окна, автозапуск и сброс конфигурации"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:19:13 +0300
 permalink: /kde-plasma-bazovye-nastrojki
 categories:
   - linux

@@ -2,7 +2,7 @@
 layout: post
 title: "Переход с KDE Plasma 5 на 6: что изменилось"
 description: "Что учесть при обновлении KDE Plasma 5 до шестой версии: Qt 6, Wayland по умолчанию, старые конфиги, плазмоиды темы и восстановление после обновления"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:29:31 +0300
 permalink: /kde5-kde6-migraciya
 categories:
   - linux

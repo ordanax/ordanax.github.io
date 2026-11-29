@@ -2,7 +2,7 @@
 layout: post
 title: "Zsh: конфиг, который экономит час в день"
 description: "Как настроить Zsh на Arch Linux: установка, oh-my-zsh и альтернативы, плагины git и kubectl, автодополнение, промпт, алиасы и история команд"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:48:05 +0300
 permalink: /zsh-konfig-ekonomiya-vremeni
 categories:
   - linux

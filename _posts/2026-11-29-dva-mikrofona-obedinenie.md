@@ -2,7 +2,7 @@
 layout: post
 title: "Два микрофона одновременно: объединение через loopback"
 description: "Как записать микрофон и системный звук вместе на Arch Linux: module-null-sink, module-loopback, монитор источника и настройка OBS"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 20:57:08 +0300
 permalink: /dva-mikrofona-obedinenie
 categories:
   - linux

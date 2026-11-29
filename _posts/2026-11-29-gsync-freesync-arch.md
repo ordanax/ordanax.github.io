@@ -2,7 +2,7 @@
 layout: post
 title: "G-Sync и FreeSync на Arch Linux: настройка без догадок"
 description: "Как включить переменную частоту обновления на Arch Linux с NVIDIA: G-Sync, FreeSync, требования к кабелю и монитору, настройка в Xorg и Wayland"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 20:44:13 +0300
 permalink: /gsync-freesync-arch
 categories:
   - linux

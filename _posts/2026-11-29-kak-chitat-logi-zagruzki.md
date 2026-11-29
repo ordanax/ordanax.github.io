@@ -2,7 +2,7 @@
 layout: post
 title: "Как читать логи загрузки: journalctl и dmesg"
 description: "Практическое руководство по логам загрузки в Arch Linux: journalctl -b и -b -1, dmesg, фильтры по службам и времени, уровень ошибок, сохранение журнала и разбор типичных проблем"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:50:37 +0300
 permalink: /kak-chitat-logi-zagruzki
 categories:
   - linux

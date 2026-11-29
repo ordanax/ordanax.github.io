@@ -2,7 +2,7 @@
 layout: post
 title: "Hyprland: автозапуск и окружение без сюрпризов"
 description: "Как правильно запускать программы и задавать переменные в Hyprland: exec-once, hyprctl setenv, XDG-переменные, polkit и systemd-юниты пользователя"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:08:16 +0300
 permalink: /hyprland-avtozapusk-okruzhenie
 categories:
   - linux

@@ -2,7 +2,7 @@
 layout: post
 title: "KDE Plasma крашится после обновления: сброс и kwallet"
 description: "Что делать, если Plasma падает или ведёт себя странно после pacman -Syu: журналы kwin, перезапуск оболочки, сброс конфигов, частичное обновление и проблемы с kwallet"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:21:14 +0300
 permalink: /kde-plasma-posle-obnovleniya
 categories:
   - linux

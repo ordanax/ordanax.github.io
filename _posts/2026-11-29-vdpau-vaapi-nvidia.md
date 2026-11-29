@@ -2,7 +2,7 @@
 layout: post
 title: "VDPAU и VAAPI: аппаратное видео с NVIDIA"
 description: "Как включить аппаратное декодирование видео на NVIDIA в Arch Linux: vdpauinfo, vainfo, nvdec, настройки mpv, VLC и браузера"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 20:43:21 +0300
 permalink: /vdpau-vaapi-nvidia
 categories:
   - linux

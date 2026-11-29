@@ -2,7 +2,7 @@
 layout: post
 title: "Горячие клавиши в KDE и GNOME: как собрать удобный список"
 description: "Где смотреть и как менять сочетания клавиш в KDE Plasma и GNOME: системные настройки, kglobalaccelrc и dconf, типичные сочетания по умолчанию, конфликты и перенос настроек"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:37:53 +0300
 permalink: /goryachie-klavishi-kde-gnome
 categories:
   - linux

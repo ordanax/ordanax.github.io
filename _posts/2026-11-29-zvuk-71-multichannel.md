@@ -2,7 +2,7 @@
 layout: post
 title: "Многоканальный звук 7.1 на Arch Linux: профили и тест"
 description: "Как включить объёмный звук 7.1 в PipeWire: профили карты, проверка каналов через pactl и speaker-test, типичные проблемы с HDMI и Bluetooth"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 20:46:07 +0300
 permalink: /zvuk-71-multichannel
 categories:
   - linux

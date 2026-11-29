@@ -2,7 +2,7 @@
 layout: post
 title: "Bluetooth: высокое качество и микрофон одновременно"
 description: "Почему качество звука падает при включении микрофона гарнитуры: A2DP и mSBC, переключение профилей в PipeWire и обход через отдельный микрофон"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 20:58:34 +0300
 permalink: /bluetooth-kachestvo-i-mikrofon
 categories:
   - linux

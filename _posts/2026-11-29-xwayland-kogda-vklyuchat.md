@@ -2,7 +2,7 @@
 layout: post
 title: "XWayland: когда включать прослойку и когда без неё обойтись"
 description: "Что такое XWayland в Hyprland и Sway, как проверить запуск прослойки, масштабирование окон, обмен буфера и причины, по которым старые приложения всё ещё нужны"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:16:57 +0300
 permalink: /xwayland-kogda-vklyuchat
 categories:
   - linux

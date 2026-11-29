@@ -2,7 +2,7 @@
 layout: post
 title: "Переключение между X11-менеджерами без смертельного исхода"
 description: "Как безопасно переключаться между i3, Openbox, bspwm и awesome: ~/.xinitrc, менеджер входа, тестовый пользователь, резервные копии и откат после ошибки"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:44:29 +0300
 permalink: /perekhod-mezhdu-x11-menedzherami
 categories:
   - linux

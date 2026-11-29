@@ -2,7 +2,7 @@
 layout: post
 title: "Восстановление только /etc: как спасать конфигурации после поломки"
 description: "Как восстанавливать каталог /etc в Arch Linux: файлы .pacsave и .pacnew, снапшоты Btrfs и tar-архивы"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 20:15:59 +0300
 permalink: /etc-recovery
 categories:
   - linux

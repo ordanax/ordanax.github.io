@@ -2,7 +2,7 @@
 layout: post
 title: "Автоподключение Bluetooth-наушников после перезагрузки"
 description: "Почему наушники не подключаются сами после включения компьютера: trust в bluetoothctl, AutoEnable, автоподключение в BlueZ и повторное сопряжение"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:01:29 +0300
 permalink: /bluetooth-avtopodklyuchenie
 categories:
   - linux

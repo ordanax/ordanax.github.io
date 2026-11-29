@@ -2,7 +2,7 @@
 layout: post
 title: "Тачскрин и сенсорный ввод в Wayland: libinput и Hyprland"
 description: "Как работает сенсорный экран в Wayland: проверка через libinput и evtest, настройки Hyprland, жесты, калибровка и отличия от X11"
-date: 2026-11-29 00:00:00 +0300
+date: 2026-11-29 21:15:27 +0300
 permalink: /tachskrin-wayland-libinput
 categories:
   - linux
