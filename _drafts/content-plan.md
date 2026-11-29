@@ -314,7 +314,7 @@ noindex: true
 ✅ 222. **Н | Запись звука с аудиокарты (loopback)** — pw-loopback, screenshot.
 223. ✅ **Н | Многоканальный звук 7.1 / surround** — профили, тест.
 224. ✅ **Н | Задержка звука (latency)**: настройка буферов периферии.
-225. **Н | PipeWire + Bluetooth AAC/aptX: кодеки** — (см. Bluetooth), mSBC.
+225. ✅ **Н | PipeWire + Bluetooth AAC/aptX: кодеки** — (см. Bluetooth), mSBC.
 226. **Н | Управление громкостью из консоли: pamixer, playerctl** — скрипты, горячие клавиши.
 227. **Н | Звук «распадается» на разные выводы: как объединить** — combine, route.
 228. **Н | «Нет звука» при выключенном `wireplumber`** — юниты, запуск, dbus.
