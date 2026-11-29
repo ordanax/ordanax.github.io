@@ -390,7 +390,7 @@ noindex: true
 278. ✅ **Н | Обои и скринсейвер 2026: как разнообразить** — wallpapers, hyprpaper, nitrogen.
 279. ✅ **Н | Экранный менеджер vs автозапуск X** — сравнение, когда X-startx.
 280. ✅ **Н | Настройка KDE: export композитных настроек** — kwinrc параметры.
-281. **Н | Keyboard shortcuts в KDE/GNOME: полный список** — привязки.
+281. ✅ **Н | Keyboard shortcuts в KDE/GNOME: полный список** — привязки.
 
 ---
 
