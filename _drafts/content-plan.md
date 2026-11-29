@@ -261,7 +261,7 @@ noindex: true
 179. ✅ **С | Legacy NVIDIA 340/390 на новом ядре** — старые карты, nouveau.
 180. ✅ **С | «No video output after update»: что за `nomodeset` и как откатить** — пошагово (из чата).
 181. ✅ **С | Ошибки Xorg с NVIDIA: смотрим `/var/log/Xorg.0.log`** — EGL_EXT_platform, GLX.
-182. **С | NVIDIA + bumblebee: устаревший, но живой** — bbswitch, primus.
+182. ✅ **С | NVIDIA + bumblebee: устаревший, но живой** — bbswitch, primus.
 183. ✅ **С | Драйвер NVIDIA и перегрев/шумы вентиляторов** — Coolbits, fans, power limit.
 184. ✅ **С | NVIDIA + PipeWire: HDMI-звук через драйвер** — модуль hdmi, sink.
 185. ✅ **С | Как полностью удалить драйвер NVIDIA** — чистка, лом, откат к nouveau.
