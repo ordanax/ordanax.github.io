@@ -359,7 +359,7 @@ noindex: true
 252. ✅ **С | Wayland и указатели: масштаб, fractional scaling** — xwayland fix, GTK/Qt переменные.
 253. ✅ **С | Переход на Wayland: чек-лист совместимости приложений** — kdeconnect, teamviewer, экраны.
 254. ✅ **С | Sway: настройка «i3 на Wayland»** — конфиг, работа.
-255. **С | Экранная запись на Wayland: obs, wf-recorder** — portal, pipewire.
+255. ✅ **С | Экранная запись на Wayland: obs, wf-recorder** — portal, pipewire.
 256. **Н | Wayfire/композиторы «на прокачку»** — обзор.
 257. **Н | События в Hyprland: hyprctl clients, окна** — скрипты, статусы.
 258. **Н | Бар в Hyprland: waybar c модулями** — гибрид, кастомизация.
