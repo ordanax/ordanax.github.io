@@ -337,7 +337,7 @@ noindex: true
 
 ## 13. Bluetooth
 
-238. **В | Bluetooth-наушники: не подключаются, отваливаются после обновления, тихий звук** — A2DP, кодеки, Sony WH-1000XM5 (Endpoint unregistered).
+238. ✅ **В | Bluetooth-наушники: не подключаются, отваливаются после обновления, тихий звук** — A2DP, кодеки, Sony WH-1000XM5 (Endpoint unregistered).
 239. **С | Качественный кодек и микрофон одновременно** — почему падает качество, mSBC, PipeWire.
 240. **С | bluetooth.service запущен, но NotReady** — rfkill, прошивки.
 241. **С | Bluetooth + Wi-Fi конфликт (RTL8852CE, MT7921e)** — антенны, прошивки, параметры.
