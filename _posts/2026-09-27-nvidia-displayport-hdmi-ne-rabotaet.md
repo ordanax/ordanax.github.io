@@ -37,7 +37,7 @@ xrandr --query
 xrandr --listproviders
 ```
 
-Для одного подробного вывода полезно добавить verbose:
+Для одного подробного вывода полезно добавить <code>verbose</code>:
 
 ```bash
 xrandr --verbose

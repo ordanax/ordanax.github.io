@@ -70,7 +70,7 @@ FOREIGN_WORDS = {
     "mediante", "poco", "largo", "padame", "usar", "tiene", "probleme",
     "auch", "sehr", "ist", "oder", "nicht", "pour", "avec", "dans", "est",
     "per", "con", "los", "las", "una", "son", "más",
-    "obsolete", "disputing", "number", "padding",
+    "obsolete", "disputing", "number", "padding", "inside", "verbose",
 }
 
 

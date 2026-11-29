@@ -266,7 +266,7 @@ noindex: true
 184. ✅ **С | NVIDIA + PipeWire: HDMI-звук через драйвер** — модуль hdmi, sink.
 185. ✅ **С | Как полностью удалить драйвер NVIDIA** — чистка, лом, откат к nouveau.
 186. ✅ **С | NVIDIA + CUDA: машинное обучение на Arch** — toolkit, драйвер, verifier.
-187. **Н | VDPAU/VAAPI: аппаратное видео с NVIDIA** — браузер, mpv, VLC.
+187. ✅ **Н | VDPAU/VAAPI: аппаратное видео с NVIDIA** — браузер, mpv, VLC.
 188. **Н | G-Sync/FreeSync на Arch** — монитор, драйвер, compositor.
 189. ✅ **Н | Не открывается nvidia-settings: PORTABLE DBUS** — модуль, разрешение.
 190. ✅ **Н | «nvidia-smi not found»: полная диагностика сервиса** — модуль ядра, DKMS.
