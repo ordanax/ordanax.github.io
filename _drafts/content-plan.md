@@ -438,16 +438,16 @@ noindex: true
 
 ## 18. Сеть: Wi-Fi, Ethernet, NetworkManager, iwd
 
-314. **В | Wi-Fi обрывы на MediaTek MT7921e / Realtek RTL8852CE, конфликт BT+Wi-Fi** — обрывы после обновления ядра.
-315. **В | iwctl не подключается / Network is unreachable** — диагностика IWD.
-316. **В | NetworkManager: «Secrets were required, but not provided»** — keyring, nm-applet.
-317. **С | NetworkManager vs systemd-networkd vs netctl** — выбор, миграция.
-318. **С | Статический IP через NetworkManager и systemd-networkd** — конфиги.
-319. **С | Wi-Fi в терминале: iwctl, wpa_supplicant, nmcli** — полное покрытие.
-320. **С | «Нет сети» после установки: самые частые причины** — firmware, rfkill, driver.
-321. **С | Скорость сети: тесты и диагностика (ethtool, iperf3)** — где узкое место.
-322. **С | Силиконовые тонкости: 802.11ac/ax и каналы** — роутер, региональные ограничения.
-323. **С | Решение проблем DNS: resolv.conf, systemd-resolved, stub** — откуда DNS.
+314. ✅ **В | Wi-Fi обрывы на MediaTek MT7921e / Realtek RTL8852CE, конфликт BT+Wi-Fi** — обрывы после обновления ядра.
+315. ✅ **В | iwctl не подключается / Network is unreachable** — диагностика IWD.
+316. ✅ **В | NetworkManager: «Secrets were required, but not provided»** — keyring, nm-applet.
+317. ✅ **С | NetworkManager vs systemd-networkd vs netctl** — выбор, миграция.
+318. ✅ **С | Статический IP через NetworkManager и systemd-networkd** — конфиги.
+319. ✅ **С | Wi-Fi в терминале: iwctl, wpa_supplicant, nmcli** — полное покрытие.
+320. ✅ **С | «Нет сети» после установки: самые частые причины** — firmware, rfkill, driver.
+321. ✅ **С | Скорость сети: тесты и диагностика (ethtool, iperf3)** — где узкое место.
+322. ✅ **С | Силиконовые тонкости: 802.11ac/ax и каналы** — роутер, региональные ограничения.
+323. ✅ **С | Решение проблем DNS: resolv.conf, systemd-resolved, stub** — откуда DNS.
 324. **С | Хосты и сети: /etc/hosts, /etc/nsswitch.conf** — порядок разрешения.
 325. **С | Собственная точка доступа: create_ap/hostapd** — гостевой доступ.
 326. **С | Проброс портов и NAT с iptables/nftables** — основы, redirect.
