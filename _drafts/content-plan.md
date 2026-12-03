@@ -473,9 +473,9 @@ noindex: true
 341. ✅ **С | Монтирование USB и внешних дисков автоматически** — udisks2, gvfs (кейс 18).
 342. ✅ **С | Разметка диска: gdisk, fdisk, parted** — таблица разделов за 10 минут.
 343. ✅ **С | LVM: базовые операции и расширение** — pv/vg/lv, resize.
-344. **С | ext4: тонкая настройка и обслуживание** — e2fsck, resize2fs, ошибки.
-345. **С | Swap: swapfile vs swap partition в 2026** — zram, размеры.
-346. **С | SMART: проверка здоровья диска** — smartctl, self-test.
+344. ✅ **С | ext4: тонкая настройка и обслуживание** — e2fsck, resize2fs, ошибки.
+345. ✅ **С | Swap: swapfile vs swap partition в 2026** — zram, размеры.
+346. ✅ **С | SMART: проверка здоровья диска** — smartctl, self-test.
 347. **С | Монтирование по uuid/label/id: полное сравнение** — fstab, systemd.
 348. **С | Восстановление данных: testdisk, photorec** — базовые сценарии.
 349. **С | XFS: когда выбирать и как обслуживать** — xfs_repair, особенности.
